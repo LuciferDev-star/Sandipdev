@@ -25,12 +25,12 @@ const projects = [
     stack: "C++ · Architecture Case Study",
     link: "/projects/DPI_Architecture_Case_Study.pdf",
   },
-  // {
-  //   title: "PLANTED Web App",
-  //   category: "Full Stack Development",
-  //   stack: "Next.js · React · API Integration · Deployment",
-  //   link: "https://www.figma.com/proto/91sTWwHBFaOaYPqImsVETV/ANT-Design-System?node-id=17595-2069&viewport=18517%2C23748%2C0.46&t=8gVEdZ4vhjmtRzlI-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=17595%3A2069&show-proto-sidebar=1&page-id=1225%3A29332",
-  // },
+  {
+    title: "VectorDB Case Study",
+    category: "Systems Engineering",
+    stack: "Vector Database · Architecture Case Study",
+    link: "/projects/VectorDB_Case_Study.pdf",
+  },
 ];
 
 const projectCategories = (p) => p.categories ?? [p.category];
