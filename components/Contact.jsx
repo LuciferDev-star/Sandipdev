@@ -44,7 +44,9 @@ export default function Contact() {
               Tell me about your idea and I&apos;ll get back to you within 24 hours.
             </p>
             <a
-              href="mailto:sandip1080p@gmail.com"
+              href="https://www.linkedin.com/in/sandip-bhattacharya-baa7611a7/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 w-full btn-pill bg-[#f28c4a] text-black font-semibold py-4 hover:opacity-90 transition"
             >
               Send a Message
